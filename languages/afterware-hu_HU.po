@@ -245,6 +245,9 @@ msgstr "Hiba"
 msgid "Build list unavailable"
 msgstr "A verziólista nem érhető el"
 
+msgid "Check connection and coverage"
+msgstr "Kapcsolat és előfizetés ellenőrzése"
+
 msgid "Choose whether this is a breakage or a question."
 msgstr "Válassza ki, hogy hibát jelez vagy kérdést tesz fel."
 
@@ -260,6 +263,9 @@ msgstr "Az updates.afterware.io címről érkeznek, és alá vannak írva. Amit 
 msgid "Connect this site first (wp afterware connect --key=…)"
 msgstr "Először kapcsolja össze a webhelyet (wp afterware connect --key=…)"
 
+msgid "Connect this site to Afterware"
+msgstr "Webhely csatlakoztatása az Afterware-hez"
+
 msgid "Connect this site to Afterware first."
 msgstr "Először kapcsolja össze ezt a webhelyet az Afterware-rel."
 
@@ -268,6 +274,9 @@ msgstr "Webhely összekapcsolása a fiókjával"
 
 msgid "Connect to your Afterware account"
 msgstr "Kapcsolódás az Afterware-fiókhoz"
+
+msgid "Connect your site to switch this plugin"
+msgstr "A váltáshoz csatlakoztassa a webhelyet"
 
 msgid "Connected"
 msgstr "Kapcsolódva"
@@ -334,6 +343,9 @@ msgstr "Megjelenített név"
 
 msgid "Documentation"
 msgstr "Dokumentáció"
+
+msgid "Enable updates for this site"
+msgstr "Frissítések bekapcsolása ezen a webhelyen"
 
 msgid "Every scan sends this list and nothing more."
 msgstr "Minden vizsgálat ezt a listát küldi el, mást nem."
@@ -661,6 +673,9 @@ msgstr "Vizsgálat indítása"
 msgid "Select and copy the code manually"
 msgstr "Jelölje ki és másolja ki a kódot"
 
+msgid "Set up updates for this site"
+msgstr "Frissítések beállítása ehhez a webhelyhez"
+
 msgid "Settings"
 msgstr "Beállítások"
 
@@ -675,6 +690,9 @@ msgstr "Összes bővítmény megjelenítése"
 
 msgid "Show the exact lines that would be sent"
 msgstr "Az elküldendő sorok megjelenítése"
+
+msgid "Sign in or create a free Afterware account. We’ll use this installation’s address and connection code for you. You can review the subscription before paying."
+msgstr "Jelentkezzen be, vagy hozzon létre egy ingyenes Afterware-fiókot. A webhely címét és a kapcsolódási kódot automatikusan átvesszük. Fizetés előtt áttekintheti az előfizetést."
 
 msgid "Signature does not verify against any key pinned in this build."
 msgstr "Az aláírás egyik, ebben a verzióban rögzített kulccsal sem ellenőrizhető."
@@ -1003,6 +1021,9 @@ msgstr "Telepített verzió: %s"
 msgid "View"
 msgstr "Megtekintés"
 
+msgid "We could not check this site’s connection. Try again in a moment."
+msgstr "Nem sikerült ellenőrizni a webhely kapcsolatát. Próbálja újra egy kis idő múlva."
+
 msgid "What changes when you switch"
 msgstr "Mi változik a váltással?"
 
@@ -1017,6 +1038,9 @@ msgstr "Mit küld el a webhely?"
 
 msgid "What you did, what you expected, and what happened instead."
 msgstr "Mit tett, mire számított, és ehelyett mi történt?"
+
+msgid "When you’re finished, come back here to check coverage and review the switch."
+msgstr "Ha végzett, térjen vissza ide az előfizetés ellenőrzéséhez és a váltás áttekintéséhez."
 
 msgid "Whether the plugin is switched on."
 msgstr "Be van-e kapcsolva a bővítmény."
@@ -1059,6 +1083,9 @@ msgstr "Nincs jogosultsága az Afterware kezeléséhez ezen a webhelyen."
 
 msgid "Your settings and data"
 msgstr "Beállítások és adatok"
+
+msgid "Your site is connected. Use a seat from your subscription, or choose a plan for this website."
+msgstr "A webhely már csatlakozik a fiókhoz. Rendeljen hozzá egy helyet a meglévő előfizetéséből, vagy válasszon csomagot ehhez a webhelyhez."
 
 msgid "always"
 msgstr "mindig"

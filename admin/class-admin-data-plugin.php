@@ -71,6 +71,11 @@ trait Admin_Data_Plugin {
 			);
 		}
 
+		// Account setup must not hide a local incompatibility or a failed site-key check.
+		$guard          = $offer['allowed'];
+		$setup_possible = true === $guard || 'afterware_no_build' === $guard->get_error_code()
+			|| ( 'afterware_update_access' === $guard->get_error_code() && 402 === $guard->get_error_data()['status'] );
+
 		return array(
 			'slug'             => $slug,
 			'can_verify'       => $can_verify,
@@ -85,6 +90,7 @@ trait Admin_Data_Plugin {
 			'latest'           => $latest,
 			'may_manage'       => $may,
 			'can_switch'       => $offer['allowed'],
+			'setup'            => null === $record && null !== $file && $can_verify && $may && $setup_possible && null !== self::report_latest( $slug ) ? self::setup_step() : '',
 			'show_switch_form' => null === $version_error && ! $runtime_error,
 			'can_revert'       => ( null === $record ) ? null : Switch_Guard::can_revert( $slug ),
 			'backup_location'  => Backups::location(),
@@ -94,6 +100,18 @@ trait Admin_Data_Plugin {
 			'chip'             => $chip,
 			'activity'         => self::described( Activity::for_slug( $slug ) ),
 		);
+	}
+
+	/** Next account step from the same registered installation's report. */
+	private static function setup_step() {
+		$report = Report::get();
+		if ( ! isset( $report['site']['plan'] ) || 'free' !== $report['site']['plan'] ) {
+			return '';
+		}
+		if ( ! isset( $report['site']['claimed'] ) ) {
+			return 'check';
+		}
+		return $report['site']['claimed'] ? 'coverage' : 'claim';
 	}
 
 	/**

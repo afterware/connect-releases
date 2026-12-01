@@ -63,6 +63,7 @@ final class Actions {
 	public static function register_hooks() {
 		$handlers = array(
 			'claim_code'     => 'claim_code',
+			'switch_setup'   => 'switch_setup',
 			'scan'           => 'scan',
 			'switch'         => 'switch_plugin',
 			'revert'         => 'revert_plugin',

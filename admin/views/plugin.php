@@ -89,6 +89,8 @@ if ( ! $data['known'] ) {
 				<h2><?php esc_html_e( 'Updates cannot be verified', 'afterware' ); ?></h2>
 				<p><?php esc_html_e( 'This build of Afterware Connect cannot verify updates yet. Update Afterware Connect when a new version is available.', 'afterware' ); ?></p>
 			</div>
+		<?php elseif ( ! empty( $data['setup'] ) ) : ?>
+			<?php require __DIR__ . '/partials/switch-setup.php'; ?>
 		<?php elseif ( $data['on_afterware'] ) : ?>
 			<div class="afterware-card">
 				<h2><?php esc_html_e( 'On the Afterware build', 'afterware' ); ?></h2>

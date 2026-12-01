@@ -41,7 +41,9 @@ trait Admin_Data_Rows {
 		$records    = Switch_Record::all();
 		$can_verify = array() !== Key_Ring::trusted_at( time() );
 
-		$rows = array();
+		$rows           = array();
+		$access         = Update_Access::error();
+		$needs_coverage = null !== $access && 402 === $access->get_error_data()['status'] && 'free' === ( $report['site']['plan'] ?? null );
 		foreach ( $plugins as $entry ) {
 			if ( ! is_array( $entry ) || ! isset( $entry['slug'] ) ) {
 				continue;
@@ -52,7 +54,7 @@ trait Admin_Data_Rows {
 			$record    = isset( $records[ $slug ] ) ? $records[ $slug ] : null;
 			$pending   = ( null !== $record ) && ( $record['pending'] || null !== $record['failed_at'] );
 
-			$can_switch    = $can_verify && null === Update_Access::error()
+			$can_switch    = $can_verify && ( null === $access || $needs_coverage )
 				&& null === $record
 				&& ! empty( $afterware['switch_available'] );
 			$latest        = self::latest( $slug, $catalog, $afterware );

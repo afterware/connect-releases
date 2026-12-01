@@ -245,6 +245,9 @@ msgstr "Funktionsfehler"
 msgid "Build list unavailable"
 msgstr "Versionsliste nicht verfügbar"
 
+msgid "Check connection and coverage"
+msgstr "Verbindung und Lizenz prüfen"
+
 msgid "Choose whether this is a breakage or a question."
 msgstr "Wählen Sie, ob es sich um einen Funktionsfehler oder eine Frage handelt."
 
@@ -260,6 +263,9 @@ msgstr "Sie stammen von updates.afterware.io und sind signiert. Schlägt die Pr�
 msgid "Connect this site first (wp afterware connect --key=…)"
 msgstr "Verbinden Sie zuerst die Website (wp afterware connect --key=…)"
 
+msgid "Connect this site to Afterware"
+msgstr "Diese Website mit Afterware verbinden"
+
 msgid "Connect this site to Afterware first."
 msgstr "Verbinden Sie die Website zuerst mit Afterware."
 
@@ -268,6 +274,9 @@ msgstr "Diese Website mit Ihrem Konto verbinden"
 
 msgid "Connect to your Afterware account"
 msgstr "Mit Ihrem Afterware-Konto verbinden"
+
+msgid "Connect your site to switch this plugin"
+msgstr "Website verbinden, um zur gepflegten Version zu wechseln"
 
 msgid "Connected"
 msgstr "Verbunden"
@@ -334,6 +343,9 @@ msgstr "Anzeigename"
 
 msgid "Documentation"
 msgstr "Dokumentation"
+
+msgid "Enable updates for this site"
+msgstr "Updates für diese Website aktivieren"
 
 msgid "Every scan sends this list and nothing more."
 msgstr "Jede Prüfung übermittelt ausschließlich diese Angaben."
@@ -661,6 +673,9 @@ msgstr "Jetzt prüfen"
 msgid "Select and copy the code manually"
 msgstr "Code markieren und manuell kopieren"
 
+msgid "Set up updates for this site"
+msgstr "Updates für diese Website einrichten"
+
 msgid "Settings"
 msgstr "Einstellungen"
 
@@ -675,6 +690,9 @@ msgstr "Alle Plugins anzeigen"
 
 msgid "Show the exact lines that would be sent"
 msgstr "Anzuheftende Protokollzeilen anzeigen"
+
+msgid "Sign in or create a free Afterware account. We’ll use this installation’s address and connection code for you. You can review the subscription before paying."
+msgstr "Melden Sie sich an oder erstellen Sie ein kostenloses Afterware-Konto. Die Adresse dieser Installation und der Verbindungscode werden übernommen. Vor der Zahlung können Sie das Abo prüfen."
 
 msgid "Signature does not verify against any key pinned in this build."
 msgstr "Die Signatur lässt sich mit keinem in dieser Version verankerten Schlüssel prüfen."
@@ -1003,6 +1021,9 @@ msgstr "Version %s installiert"
 msgid "View"
 msgstr "Ansehen"
 
+msgid "We could not check this site’s connection. Try again in a moment."
+msgstr "Die Verbindung dieser Website konnte nicht geprüft werden. Versuchen Sie es gleich noch einmal."
+
 msgid "What changes when you switch"
 msgstr "Was sich beim Wechsel ändert"
 
@@ -1017,6 +1038,9 @@ msgstr "Welche Daten diese Website sendet"
 
 msgid "What you did, what you expected, and what happened instead."
 msgstr "Was haben Sie getan, was haben Sie erwartet und was ist stattdessen passiert?"
+
+msgid "When you’re finished, come back here to check coverage and review the switch."
+msgstr "Kehren Sie anschließend hierher zurück, um die Lizenz zu prüfen und den Wechsel zu bestätigen."
 
 msgid "Whether the plugin is switched on."
 msgstr "Ob das Plugin aktiviert ist."
@@ -1059,6 +1083,9 @@ msgstr "Sie dürfen Afterware auf dieser Website nicht verwalten."
 
 msgid "Your settings and data"
 msgstr "Ihre Einstellungen und Daten"
+
+msgid "Your site is connected. Use a seat from your subscription, or choose a plan for this website."
+msgstr "Ihre Website ist verbunden. Weisen Sie ihr eine Lizenz aus Ihrem Abo zu oder wählen Sie einen Tarif für diese Website."
 
 msgid "always"
 msgstr "immer"
