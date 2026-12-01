@@ -1,0 +1,1107 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Afterware Connect\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$s is back on the upstream copy %2$s."
+msgstr "%1$s verwendet wieder die ursprüngliche Version %2$s."
+
+msgid "%1$s is now on the Afterware build %2$s. A backup of the upstream copy is kept at %3$s."
+msgstr "%1$s verwendet jetzt die Afterware-Version %2$s. Die Sicherung der ursprünglichen Version liegt unter %3$s."
+
+msgid "%1$s reverted from %2$s to %3$s. Backup kept at: %4$s"
+msgstr "%1$s wurde von %2$s auf %3$s zurückgesetzt. Sicherung unter %4$s."
+
+msgid "%1$s switched from %2$s to %3$s. Backup: %4$s"
+msgstr "%1$s wurde von %2$s auf %3$s umgestellt. Sicherung: %4$s"
+
+msgid "%1$s was reverted from the Afterware build %2$s to the original %3$s."
+msgstr "%1$s wurde von der Afterware-Version %2$s auf die ursprüngliche Version %3$s zurückgesetzt."
+
+msgid "%1$s was switched to the Afterware build, from %2$s to %3$s."
+msgstr "%1$s wurde von Version %2$s auf die Afterware-Version %3$s umgestellt."
+
+msgid "%1$s was updated from %2$s to %3$s."
+msgstr "%1$s wurde von %2$s auf %3$s aktualisiert."
+
+msgid "%1$s — switch: failed (%2$s)"
+msgstr "%1$s: Wechsel fehlgeschlagen (%2$s)"
+
+msgid "%1$s — switch: pending since %2$s UTC"
+msgstr "%1$s: Wechsel ausstehend seit %2$s UTC"
+
+msgid "%d key added"
+msgid_plural "%d keys added"
+msgstr[0] "%d Schlüssel hinzugefügt"
+msgstr[1] "%d Schlüssel hinzugefügt"
+
+msgid "%d key revoked"
+msgid_plural "%d keys revoked"
+msgstr[0] "%d Schlüssel widerrufen"
+msgstr[1] "%d Schlüssel widerrufen"
+
+msgid "%d plugin(s) could not be hashed and were left out of the inventory."
+msgstr "Für %d Plugin(s) konnte keine Prüfsumme berechnet werden. Sie wurden im Inventar ausgelassen."
+
+msgid "%s ago"
+msgstr "vor %s"
+
+msgid "%s is a single-file plugin, which Afterware cannot switch yet."
+msgstr "%s besteht aus einer einzigen Datei. Afterware kann solche Plugins noch nicht umstellen."
+
+msgid "%s is active for the whole network. Afterware Connect switches plugins per site only, so this one stays as it is."
+msgstr "%s ist netzwerkweit aktiviert. Connect stellt Plugins nur pro Website um. Dieses Plugin bleibt daher unverändert."
+
+msgid "%s is already on Afterware. Revert it first if you want to go back to the original."
+msgstr "%s verwendet bereits Afterware. Stellen Sie die Sicherung wieder her, um zur ursprünglichen Version zurückzukehren."
+
+msgid "%s is not on an Afterware build, so there is nothing to revert."
+msgstr "%s verwendet keine Afterware-Version. Es gibt nichts zurückzusetzen."
+
+msgid "%s — switch: pending"
+msgstr "%s: Wechsel ausstehend"
+
+msgid "--kind must be one of: question, breakage."
+msgstr "Für --kind sind question und breakage zulässig."
+
+msgid "A SHA-256 of readme.txt, when the plugin has one."
+msgstr "SHA-256-Prüfsumme der Datei readme.txt, sofern vorhanden."
+
+msgid "A SHA-256 of the plugin main file, so Afterware can tell builds apart."
+msgstr "SHA-256-Prüfsumme der Plugin-Hauptdatei zur Unterscheidung der Builds."
+
+msgid "A backup"
+msgstr "Eine Sicherung"
+
+msgid "A backup zip of the copy you have now is kept at"
+msgstr "Das ZIP-Archiv der aktuellen Version liegt unter"
+
+msgid "A key ring is stored but is not trusted by this build, so it is being ignored and only the pinned keys count. Refreshing will replace it."
+msgstr "Dieser Build vertraut dem gespeicherten Schlüsselbund nicht. Es gelten nur die im Plugin verankerten Schlüssel. Beim Aktualisieren wird der gespeicherte Schlüsselbund ersetzt."
+
+msgid "A previous switch did not finish. Revert to restore the upstream copy."
+msgstr "Ein früherer Wechsel wurde nicht abgeschlossen. Stellen Sie die ursprüngliche Version wieder her."
+
+msgid "A previous switch of %s did not finish. Revert it first, then try again."
+msgstr "Ein früherer Wechsel von %s wurde nicht abgeschlossen. Stellen Sie zuerst die Sicherung wieder her und versuchen Sie es erneut."
+
+msgid "A replacement invalidates the previous unused code. If this site already belongs to a workspace, ask its owner to move it from the dashboard."
+msgstr "Ein neuer Code macht den bisher ungenutzten Code ungültig. Gehört die Website bereits zu einem Arbeitsbereich, bitten Sie dessen Inhaber, sie im Dashboard zu verschieben."
+
+msgid "A support ticket is easier to answer with the tail of your debug log attached. It is off unless you turn it on, and you can see the exact lines before you send them on the Tickets screen."
+msgstr "Die letzten Zeilen des Debug-Protokolls können bei der Bearbeitung eines Tickets helfen. Sie werden nur mit Ihrer Zustimmung angehängt. In der Ticketansicht können Sie die Zeilen vor dem Senden einsehen."
+
+msgid "A ticket needs a subject and a description of what happened."
+msgstr "Geben Sie einen Betreff ein und beschreiben Sie, was passiert ist."
+
+msgid "API host"
+msgstr "API-Host"
+
+msgid "About"
+msgstr "Über das Plugin"
+
+msgid "About this site"
+msgstr "Über diese Website"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Activity"
+msgstr "Aktivität"
+
+msgid "Activity for this plugin"
+msgstr "Aktivität für dieses Plugin"
+
+msgid "After the first one, scans run once a day on their own."
+msgstr "Nach der ersten Prüfung laufen weitere Prüfungen automatisch einmal täglich."
+
+msgid "Afterware"
+msgstr "Afterware"
+
+msgid "Afterware Connect is too old to verify current updates. Update Afterware Connect."
+msgstr "Diese Version von Afterware Connect ist zu alt, um aktuelle Updates zu prüfen. Aktualisieren Sie Afterware Connect."
+
+msgid "Afterware Connect supports single sites in this version. Activate it per site instead of network-wide."
+msgstr "Diese Version von Afterware Connect unterstützt einzelne Websites. Aktivieren Sie das Plugin für jede Website einzeln."
+
+msgid "Afterware activity"
+msgstr "Afterware-Aktivität"
+
+msgid "Afterware answered with HTTP %d."
+msgstr "Afterware hat mit HTTP %d geantwortet."
+
+msgid "Afterware answered, but not with a report. Nothing was saved; try again in a minute."
+msgstr "Die Antwort von Afterware enthielt keinen Bericht. Es wurde nichts gespeichert. Versuchen Sie es in einer Minute erneut."
+
+msgid "Afterware could not authorize updates for this site. Check the connection in Afterware Settings or contact support. Installed plugins keep working, and local reverts remain available."
+msgstr "Afterware konnte Updates für diese Website nicht freigeben. Prüfen Sie die Verbindung in den Afterware-Einstellungen oder kontaktieren Sie den Support. Installierte Plugins laufen weiter. Lokale Sicherungen lassen sich weiterhin wiederherstellen."
+
+msgid "Afterware could not be reached: %s."
+msgstr "Afterware war nicht erreichbar: %s."
+
+msgid "Afterware could not verify the update for %s. The update was not installed and your site was not changed. Check the Afterware activity log, or contact support if this keeps happening."
+msgstr "Afterware konnte das Update für %s nicht verifizieren. Es wurde nichts installiert und Ihre Website blieb unverändert. Prüfen Sie das Aktivitätsprotokoll oder kontaktieren Sie bei wiederholtem Auftreten den Support."
+
+msgid "Afterware could not write the backup archive %s, so it did not change anything."
+msgstr "Afterware konnte das Sicherungsarchiv %s nicht schreiben. Es wurde nichts geändert."
+
+msgid "Afterware did not restore it. Reinstall the original plugin from its own source."
+msgstr "Afterware hat es nicht wiederhergestellt. Installieren Sie das ursprüngliche Plugin erneut aus seiner eigenen Quelle."
+
+msgid "Afterware does not know which plugin you meant. Nothing is installed under that name on this site, and Afterware has no record of switching one."
+msgstr "Auf dieser Website ist unter diesem Namen kein Plugin installiert. Auch ein früherer Wechsel ist nicht verzeichnet."
+
+msgid "Afterware does not maintain a build of this plugin."
+msgstr "Afterware pflegt keine Version dieses Plugins."
+
+msgid "Afterware found no files to back up for %s, so it did not change anything."
+msgstr "Afterware hat für %s keine zu sichernden Dateien gefunden. Es wurde nichts geändert."
+
+msgid "Afterware has been notified."
+msgstr "Afterware wurde benachrichtigt."
+
+msgid "Afterware has no record of a backup for this plugin."
+msgstr "Für dieses Plugin ist keine Sicherung verzeichnet."
+
+msgid "Afterware has no verified build of %s to switch to yet."
+msgstr "Für %s gibt es derzeit keine verifizierte Afterware-Version zum Wechseln."
+
+msgid "Afterware has no verified build of this plugin to switch to yet."
+msgstr "Für dieses Plugin gibt es derzeit keine verifizierte Afterware-Version zum Wechseln."
+
+msgid "Afterware has not catalogued these yet."
+msgstr "Diese Plugins sind noch nicht im Afterware-Katalog erfasst."
+
+msgid "Afterware has not looked at this site yet. A scan sends the list of plugins and themes that are installed and brings back what Afterware knows about each one."
+msgstr "Diese Website wurde noch nicht geprüft. Bei der Prüfung wird eine Liste der installierten Plugins und Themes übermittelt. Sie sehen anschließend die verfügbaren Informationen zu jedem Eintrag."
+
+msgid "Afterware keeps a copy of the plugin it replaces in %s, and cannot write there. Make that directory writable by the web server user, then try again."
+msgstr "Afterware sichert das zu ersetzende Plugin unter %s, hat dort aber keinen Schreibzugriff. Erteilen Sie dem Webserver-Benutzer Schreibrechte für das Verzeichnis und versuchen Sie es erneut."
+
+msgid "Afterware latest"
+msgstr "Neueste Afterware-Version"
+
+msgid "Afterware looks after plugins whose authors stopped. This is what it knows about yours."
+msgstr "Afterware pflegt Plugins weiter, deren ursprüngliche Autoren aufgehört haben. Hier sehen Sie, was über Ihre Plugins bekannt ist."
+
+msgid "Afterware made a copy of this plugin before it started, and that copy is still on disk. Reverting puts it back exactly as it was, including whether the plugin was switched on."
+msgstr "Afterware hat das Plugin vor dem Wechsel gesichert. Die Sicherung ist noch vorhanden. Bei der Wiederherstellung erhalten Sie den vorherigen Dateistand und Aktivierungsstatus zurück."
+
+msgid "Afterware maintains a build of these."
+msgstr "Für diese Plugins pflegt Afterware eine eigene Version."
+
+msgid "Afterware registration response was missing required fields."
+msgstr "In der Registrierungsantwort von Afterware fehlen Pflichtfelder."
+
+msgid "Afterware rejected that site key."
+msgstr "Afterware hat den Website-Schlüssel abgelehnt."
+
+msgid "Afterware replaced the files for %s, but WordPress could not activate it again. Activate it from the Plugins screen, or revert to the previous version."
+msgstr "Afterware hat die Dateien von %s ersetzt, WordPress konnte das Plugin aber nicht erneut aktivieren. Aktivieren Sie es in der Plugin-Ansicht oder stellen Sie die vorige Version wieder her."
+
+msgid "Afterware replaces plugin files. The new build may run database upgrades; keep a full site backup."
+msgstr "Afterware ersetzt die Plugin-Dateien. Die neue Version kann Datenbankänderungen vornehmen. Behalten Sie eine vollständige Website-Sicherung."
+
+msgid "Afterware returned an invalid connection code. Please try again."
+msgstr "Afterware hat einen ungültigen Verbindungscode zurückgegeben. Versuchen Sie es erneut."
+
+msgid "Afterware settings"
+msgstr "Afterware-Einstellungen"
+
+msgid "Afterware ticket response was missing required fields."
+msgstr "In der Ticketantwort von Afterware fehlen Pflichtfelder."
+
+msgid "Afterware tickets"
+msgstr "Afterware-Supporttickets"
+
+msgid "Afterware updates are paused for this site. Check site coverage and billing in your Afterware account. Installed plugins keep working, and local reverts remain available."
+msgstr "Afterware-Updates für diese Website sind pausiert. Prüfen Sie im Konto die Zuordnung zum Abo und die Abrechnung. Installierte Plugins laufen weiter. Die lokale Wiederherstellung bleibt verfügbar."
+
+msgid "Afterware withdrew the signing key this update was signed with, so it was not installed. Updates resume with the next signed update from Afterware; there is nothing to do on this site."
+msgstr "Afterware hat den Signaturschlüssel dieses Updates widerrufen. Es wurde nicht installiert. Mit dem nächsten gültig signierten Update geht es weiter. Sie müssen auf der Website nichts tun."
+
+msgid "Always"
+msgstr "Immer"
+
+msgid "An administrator who can install plugins must connect this site to an account."
+msgstr "Die Website muss von einem Administrator mit Plugin-Installationsrechten mit einem Konto verbunden werden."
+
+msgid "Back to the overview"
+msgstr "Zurück zur Übersicht"
+
+msgid "Backup kept since"
+msgstr "Sicherung vorhanden seit"
+
+msgid "Breakage"
+msgstr "Funktionsfehler"
+
+msgid "Build list unavailable"
+msgstr "Versionsliste nicht verfügbar"
+
+msgid "Choose whether this is a breakage or a question."
+msgstr "Wählen Sie, ob es sich um einen Funktionsfehler oder eine Frage handelt."
+
+msgid "Client version"
+msgstr "Client-Version"
+
+msgid "Code expires:"
+msgstr "Code gültig bis:"
+
+msgid "Come from updates.afterware.io and are signed. Anything that does not verify is refused, never installed."
+msgstr "Sie stammen von updates.afterware.io und sind signiert. Schlägt die Prüfung fehl, wird das Update nicht installiert."
+
+msgid "Connect this site first (wp afterware connect --key=…)"
+msgstr "Verbinden Sie zuerst die Website (wp afterware connect --key=…)"
+
+msgid "Connect this site to Afterware first."
+msgstr "Verbinden Sie die Website zuerst mit Afterware."
+
+msgid "Connect this site to your account"
+msgstr "Diese Website mit Ihrem Konto verbinden"
+
+msgid "Connect to your Afterware account"
+msgstr "Mit Ihrem Afterware-Konto verbinden"
+
+msgid "Connected"
+msgstr "Verbunden"
+
+msgid "Connected to Afterware."
+msgstr "Mit Afterware verbunden."
+
+msgid "Connecting registers this site and gets it a key. It usually takes a second; if it did not work the first time, it is worth another try."
+msgstr "Beim Verbinden wird die Website registriert und erhält einen Schlüssel. Das dauert meist nur einen Moment. Falls es fehlschlägt, versuchen Sie es erneut."
+
+msgid "Connection"
+msgstr "Verbindung"
+
+msgid "Connection needed"
+msgstr "Verbindung erforderlich"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy connection code"
+msgstr "Verbindungscode kopieren"
+
+msgid "Copy this code, open your dashboard, choose the intended workspace and enter the code there."
+msgstr "Kopieren Sie den Code. Öffnen Sie das Dashboard, wählen Sie den gewünschten Arbeitsbereich und geben Sie den Code dort ein."
+
+msgid "Could not copy"
+msgstr "Kopieren fehlgeschlagen"
+
+msgid "Could not get a connection code. Try again shortly or contact Afterware support."
+msgstr "Der Verbindungscode konnte nicht abgerufen werden. Versuchen Sie es in Kürze erneut oder kontaktieren Sie den Afterware-Support."
+
+msgid "Danger zone"
+msgstr "Kritische Aktionen"
+
+msgid "Debug log"
+msgstr "Debug-Protokoll"
+
+msgid "Deleting Afterware Connect is a different thing, and it does delete the backups: revert anything you want the original of before you uninstall it."
+msgstr "Bei der Deinstallation von Afterware Connect werden die Sicherungen gelöscht. Stellen Sie zuvor alle Plugins wieder her, deren ursprüngliche Version Sie behalten möchten."
+
+msgid "Disconnect"
+msgstr "Verbindung trennen"
+
+msgid "Disconnect this site"
+msgstr "Verbindung dieser Website trennen"
+
+msgid "Disconnected"
+msgstr "Getrennt"
+
+msgid "Disconnected from Afterware."
+msgstr "Verbindung zu Afterware getrennt."
+
+msgid "Disconnecting stops scans and Afterware updates. Plugins already on an Afterware build stay exactly as they are, and you can still revert them from their own screens."
+msgstr "Durch das Trennen enden Prüfungen und Afterware-Updates. Bereits umgestellte Plugins bleiben unverändert und lassen sich weiterhin in ihrer jeweiligen Ansicht zurücksetzen."
+
+msgid "Dismiss"
+msgstr "Schließen"
+
+msgid "Display name"
+msgstr "Anzeigename"
+
+msgid "Documentation"
+msgstr "Dokumentation"
+
+msgid "Every scan sends this list and nothing more."
+msgstr "Jede Prüfung übermittelt ausschließlich diese Angaben."
+
+msgid "Everything Afterware Connect has done on this site, newest first. It is kept as a record and there is no button to empty it; the oldest entries fall off once there are 200."
+msgstr "Hier sehen Sie die Aktivitäten von Afterware Connect auf dieser Website, die neuesten zuerst. Die letzten 200 Einträge bleiben erhalten. Das Protokoll kann nicht manuell geleert werden."
+
+msgid "Fetched"
+msgstr "Abgerufen"
+
+msgid "For each installed plugin"
+msgstr "Je installiertem Plugin"
+
+msgid "For each installed theme"
+msgstr "Je installiertem Theme"
+
+msgid "Forget every fetched signing key and rely on only the pinned keys until the next refresh?"
+msgstr "Alle abgerufenen Signaturschlüssel verwerfen und bis zur nächsten Aktualisierung nur den im Plugin verankerten Schlüsseln vertrauen?"
+
+msgid "Forgot %s."
+msgstr "%s wurde verworfen."
+
+msgid "Forgot the stored key ring."
+msgstr "Der gespeicherte Schlüsselbund wurde verworfen."
+
+msgid "From %1$s to %2$s."
+msgstr "Von %1$s auf %2$s."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "General — not about one plugin"
+msgstr "Allgemein (ohne Bezug zu einem bestimmten Plugin)"
+
+msgid "Get a private code that expires after 15 minutes. Your site key stays on this site."
+msgstr "Fordern Sie einen privaten Code an, der 15 Minuten gültig ist. Der Website-Schlüssel verbleibt auf dieser Website."
+
+msgid "Get a replacement code"
+msgstr "Ersatzcode anfordern"
+
+msgid "Get connection code"
+msgstr "Verbindungscode anfordern"
+
+msgid "Gets “(Afterware maintained)” added, so you can tell the two apart at a glance."
+msgstr "Der Name erhält den Zusatz „(Afterware maintained)“, damit die beiden Versionen unterscheidbar sind."
+
+msgid "Going back"
+msgstr "Zurück zur vorherigen Version"
+
+msgid "How Afterware Connect works"
+msgstr "So funktioniert Afterware Connect"
+
+msgid "Include the last 200 lines of debug.log when I open a ticket"
+msgstr "Beim Eröffnen eines Tickets die letzten 200 Zeilen von debug.log anhängen"
+
+msgid "Include the last 200 lines of debug.log with this ticket"
+msgstr "Die letzten 200 Zeilen von debug.log an dieses Ticket anhängen"
+
+msgid "Install it from the WordPress updates screen"
+msgstr "Über die Update-Ansicht von WordPress installieren"
+
+msgid "Installed"
+msgstr "Installiert"
+
+msgid "Inventory, risk report and signed in-place updates for abandoned WordPress plugins, maintained by Afterware."
+msgstr "Bestandsaufnahme, Risikoberichte und signierte Updates von Afterware für eingestellte WordPress-Plugins."
+
+msgid "Key"
+msgstr "Schlüssel"
+
+msgid "Key ring"
+msgstr "Schlüsselbund"
+
+msgid "Key ring forgotten"
+msgstr "Schlüsselbund verworfen"
+
+msgid "Key ring refused"
+msgstr "Schlüsselbund abgelehnt"
+
+msgid "Kind"
+msgstr "Art"
+
+msgid "Known"
+msgstr "Bekannt"
+
+msgid "Last refreshed"
+msgstr "Zuletzt aktualisiert"
+
+msgid "Last scan: %s UTC"
+msgstr "Letzte Prüfung: %s UTC"
+
+msgid "Last scanned"
+msgstr "Zuletzt geprüft"
+
+msgid "Locale"
+msgstr "Spracheinstellung"
+
+msgid "Main file hash"
+msgstr "Prüfsumme der Hauptdatei"
+
+msgid "Maintained by Afterware"
+msgstr "Von Afterware gepflegt"
+
+msgid "Manifest does not match the expected format."
+msgstr "Das Manifest hat nicht das erwartete Format."
+
+msgid "Manifest lists the same version more than once."
+msgstr "Das Manifest führt dieselbe Version mehrfach auf."
+
+msgid "Manifest names a latest version it does not list as a release."
+msgstr "Die im Manifest als aktuell angegebene Version fehlt in der Liste der Veröffentlichungen."
+
+msgid "Manifest release entry is incomplete."
+msgstr "Der Versionseintrag im Manifest ist unvollständig."
+
+msgid "Manifest signature does not verify against the trusted Afterware key. Nothing was installed."
+msgstr "Die Manifest-Signatur konnte mit dem vertrauenswürdigen Afterware-Schlüssel nicht bestätigt werden. Es wurde nichts installiert."
+
+msgid "Manifest signature is not a valid Ed25519 signature."
+msgstr "Das Manifest enthält keine gültige Ed25519-Signatur."
+
+msgid "Manifest signed with unknown key %s. Update Afterware Connect to refresh the trusted keys."
+msgstr "Das Manifest wurde mit dem unbekannten Schlüssel %s signiert. Aktualisieren Sie Afterware Connect, um die Vertrauensschlüssel zu erneuern."
+
+msgid "Multisite"
+msgstr "Multisite"
+
+msgid "Never fetched."
+msgstr "Noch nie abgerufen."
+
+msgid "New ticket"
+msgstr "Neues Ticket"
+
+msgid "Newer version installed"
+msgstr "Neuere Version installiert"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "No Afterware signing key is trusted yet, so a key ring cannot be checked."
+msgstr "Es ist noch kein vertrauenswürdiger Afterware-Signaturschlüssel vorhanden, um den Schlüsselbund zu prüfen."
+
+msgid "No end date"
+msgstr "Kein Enddatum"
+
+msgid "No plugin is installed under the slug %s."
+msgstr "Unter der Kennung %s ist kein Plugin installiert."
+
+msgid "No plugins found."
+msgstr "Keine Plugins gefunden."
+
+msgid "No plugins match this filter."
+msgstr "Keine Plugins entsprechen diesem Filter."
+
+msgid "No scan has run yet."
+msgstr "Bisher wurde keine Prüfung durchgeführt."
+
+msgid "No scan yet"
+msgstr "Noch keine Prüfung"
+
+msgid "No signing keys"
+msgstr "Keine Signaturschlüssel"
+
+msgid "No signing keys are trusted yet."
+msgstr "Es sind noch keine vertrauenswürdigen Signaturschlüssel vorhanden."
+
+msgid "No tickets have been opened yet."
+msgstr "Es wurden noch keine Tickets eröffnet."
+
+msgid "No tickets yet. Nothing has needed one."
+msgstr "Bisher war kein Ticket erforderlich."
+
+msgid "Not connected"
+msgstr "Nicht verbunden"
+
+msgid "Not connected. Run `wp afterware connect --key=<site key>`."
+msgstr "Nicht verbunden. Führen Sie `wp afterware connect --key=<site key>` aus."
+
+msgid "Not recorded"
+msgstr "Nicht erfasst"
+
+msgid "Nothing else is sent. No content, users, options or emails."
+msgstr "Weitere Daten werden nicht gesendet, also auch keine Inhalte, Benutzer, Einstellungen oder E-Mails."
+
+msgid "Nothing has been fetched; there is nothing to forget."
+msgstr "Es wurden keine Schlüssel abgerufen. Es gibt nichts zu verwerfen."
+
+msgid "Nothing has happened to this plugin yet."
+msgstr "Für dieses Plugin ist noch keine Aktivität verzeichnet."
+
+msgid "Nothing has happened yet. Entries appear here after the first scan."
+msgstr "Noch keine Aktivität. Nach der ersten Prüfung erscheinen hier Einträge."
+
+msgid "Nothing to fetch yet."
+msgstr "Derzeit ist nichts zum Abruf verfügbar."
+
+msgid "Nothing was lost. What you wrote is still here."
+msgstr "Ihre Eingabe ist weiterhin vorhanden."
+
+msgid "On Afterware"
+msgstr "Auf Afterware umgestellt"
+
+msgid "On the Afterware build"
+msgstr "Afterware-Version installiert"
+
+msgid "Only administrators who can install plugins can do that. Nothing was changed."
+msgstr "Dazu sind Administratorrechte für die Plugin-Installation erforderlich. Es wurde nichts geändert."
+
+msgid "Only administrators who can install plugins can revert."
+msgstr "Nur Administratoren mit Plugin-Installationsrechten können eine Version wiederherstellen."
+
+msgid "Only administrators who can install plugins can switch."
+msgstr "Nur Administratoren mit Plugin-Installationsrechten können die Version wechseln."
+
+msgid "Open account dashboard"
+msgstr "Konto-Dashboard öffnen"
+
+msgid "Open and past tickets"
+msgstr "Offene und frühere Tickets"
+
+msgid "Open ticket"
+msgstr "Ticket eröffnen"
+
+msgid "Opened"
+msgstr "Eröffnet"
+
+msgid "Out of date range"
+msgstr "Außerhalb des Gültigkeitszeitraums"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "PHP version"
+msgstr "PHP-Version"
+
+msgid "Pinned"
+msgstr "Im Plugin verankert"
+
+msgid "Pinned key %s is not a valid 32-byte Ed25519 public key for its key id and was ignored."
+msgstr "Der verankerte Schlüssel %s ist kein gültiger öffentlicher 32-Byte-Ed25519-Schlüssel für seine Kennung und wurde ignoriert."
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Plugins skipped"
+msgstr "Übersprungene Plugins"
+
+msgid "Question"
+msgstr "Frage"
+
+msgid "Reactivation failed"
+msgstr "Erneute Aktivierung fehlgeschlagen"
+
+msgid "Readme hash"
+msgstr "Readme-Prüfsumme"
+
+msgid "Redirects are refused."
+msgstr "Weiterleitungen werden abgelehnt."
+
+msgid "Refresh now"
+msgstr "Jetzt aktualisieren"
+
+msgid "Register this site with Afterware first."
+msgstr "Registrieren Sie die Website zuerst bei Afterware."
+
+msgid "Registered"
+msgstr "Registriert"
+
+msgid "Registration enables reports. A connection code lets your dashboard workspace manage this site and its subscription coverage."
+msgstr "Die Registrierung ermöglicht Berichte. Mit dem Verbindungscode können Sie Website und Abo-Zuordnung in Ihrem Arbeitsbereich verwalten."
+
+msgid "Reported %d plugin."
+msgid_plural "Reported %d plugins."
+msgstr[0] "%d Plugin gemeldet."
+msgstr[1] "%d Plugins gemeldet."
+
+msgid "Requirements need review"
+msgstr "Voraussetzungen prüfen"
+
+msgid "Response over 1 MiB."
+msgstr "Die Antwort ist größer als 1 MiB."
+
+msgid "Revert %s to its original version?"
+msgstr "Die ursprüngliche Version von %s wiederherstellen?"
+
+msgid "Revert failed"
+msgstr "Wiederherstellung fehlgeschlagen"
+
+msgid "Revert restores the saved plugin files. It does not undo database changes."
+msgstr "Die Wiederherstellung setzt die gesicherten Plugin-Dateien zurück. Datenbankänderungen bleiben bestehen."
+
+msgid "Revert to upstream %s"
+msgstr "Ursprüngliche Version %s wiederherstellen"
+
+msgid "Reverted"
+msgstr "Wiederhergestellt"
+
+msgid "Reverting restores the saved upstream files and stops Afterware updating this plugin. It does not undo database changes made by the maintained build."
+msgstr "Nach der Wiederherstellung sind die gesicherten Originaldateien wieder aktiv. Afterware aktualisiert dieses Plugin dann nicht mehr. Datenbankänderungen der gepflegten Version bleiben bestehen."
+
+msgid "Revoked"
+msgstr "Widerrufen"
+
+msgid "Ring accepted: %s."
+msgstr "Schlüsselbund akzeptiert: %s."
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Scan"
+msgstr "Prüfung"
+
+msgid "Scan complete."
+msgstr "Prüfung abgeschlossen."
+
+msgid "Scan complete: %1$d stewarded plugin(s), %2$d with a switch available."
+msgstr "Prüfung abgeschlossen: %1$d gepflegte Plugin(s), für %2$d ist ein Wechsel verfügbar."
+
+msgid "Scan failed"
+msgstr "Prüfung fehlgeschlagen"
+
+msgid "Scan now"
+msgstr "Jetzt prüfen"
+
+msgid "Select and copy the code manually"
+msgstr "Code markieren und manuell kopieren"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Share the code only with the person managing this site’s workspace. Creating a code does not confirm account association or payment."
+msgstr "Geben Sie den Code nur an die Person weiter, die den Arbeitsbereich dieser Website verwaltet. Das Erstellen bestätigt weder die Kontozuordnung noch eine Zahlung."
+
+msgid "Show every plugin"
+msgstr "Alle Plugins anzeigen"
+
+msgid "Show the exact lines that would be sent"
+msgstr "Anzuheftende Protokollzeilen anzeigen"
+
+msgid "Signature does not verify against any key pinned in this build."
+msgstr "Die Signatur lässt sich mit keinem in dieser Version verankerten Schlüssel prüfen."
+
+msgid "Signing key unknown"
+msgstr "Unbekannter Signaturschlüssel"
+
+msgid "Signing key withdrawn"
+msgstr "Signaturschlüssel widerrufen"
+
+msgid "Signing keys updated"
+msgstr "Signaturschlüssel aktualisiert"
+
+msgid "Site URL"
+msgstr "Website-URL"
+
+msgid "Site id"
+msgstr "Website-Kennung"
+
+msgid "Site key"
+msgstr "Website-Schlüssel"
+
+msgid "Slug"
+msgstr "Kennung (Slug)"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Standby"
+msgstr "Reserve"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Stewarded"
+msgstr "Wird gepflegt"
+
+msgid "Stored on this site and sent with each request. It is never shown again after registration."
+msgstr "Wird auf dieser Website gespeichert und bei jeder Anfrage übermittelt. Nach der Registrierung wird der Schlüssel nicht erneut angezeigt."
+
+msgid "Subject"
+msgstr "Betreff"
+
+msgid "Switch"
+msgstr "Wechseln"
+
+msgid "Switch %s to the Afterware build?"
+msgstr "%s auf die Afterware-Version umstellen?"
+
+msgid "Switch available"
+msgstr "Wechsel verfügbar"
+
+msgid "Switch failed"
+msgstr "Wechsel fehlgeschlagen"
+
+msgid "Switch to Afterware"
+msgstr "Zu Afterware wechseln"
+
+msgid "Switch to Afterware build %s"
+msgstr "Zur Afterware-Version %s wechseln"
+
+msgid "Switch unfinished"
+msgstr "Wechsel nicht abgeschlossen"
+
+msgid "Switched"
+msgstr "Umgestellt"
+
+msgid "The Afterware build %1$s is older than your installed version %2$s. Keep your current version until a suitable maintained build is available."
+msgstr "Die Afterware-Version %1$s ist älter als Ihre installierte Version %2$s. Behalten Sie die aktuelle Version, bis eine passende gepflegte Version verfügbar ist."
+
+msgid "The Update URI header, when the plugin has one."
+msgstr "Der Update-URI-Header des Plugins, sofern vorhanden."
+
+msgid "The backup %s has changed since Afterware made it."
+msgstr "Die Sicherung %s wurde seit ihrer Erstellung durch Afterware verändert."
+
+msgid "The backup Afterware made of this plugin is no longer at %s, so it cannot be restored. Reinstall the original plugin from its own source."
+msgstr "Die erstellte Sicherung ist unter %s nicht mehr vorhanden. Installieren Sie das ursprüngliche Plugin erneut aus seiner eigenen Quelle."
+
+msgid "The backup is at"
+msgstr "Die Sicherung liegt unter"
+
+msgid "The build requirements or runtime versions could not be compared. Ask support to review them before installing this build."
+msgstr "Die Voraussetzungen konnten nicht mit den Laufzeitversionen verglichen werden. Lassen Sie die Angaben vor der Installation vom Support prüfen."
+
+msgid "The confirmation text did not match. Nothing was changed."
+msgstr "Der Bestätigungstext stimmt nicht überein. Es wurde nichts geändert."
+
+msgid "The current signed manifest does not list the version Afterware was asked to install."
+msgstr "Das aktuelle signierte Manifest führt die zur Installation angeforderte Version nicht auf."
+
+msgid "The current signed manifest no longer offers this update package."
+msgstr "Das aktuelle signierte Manifest bietet dieses Update-Paket nicht mehr an."
+
+msgid "The downloaded update file could not be read to check its hash."
+msgstr "Die heruntergeladene Update-Datei konnte zum Prüfen der Prüfsumme nicht gelesen werden."
+
+msgid "The downloaded update file does not match the hash in the signed manifest."
+msgstr "Die Prüfsumme der heruntergeladenen Datei stimmt nicht mit der im signierten Manifest überein."
+
+msgid "The install did not complete. Your previous copy of %1$s is saved at %2$s; use Revert to restore it."
+msgstr "Die Installation wurde nicht abgeschlossen. Der vorherige Stand von %1$s liegt unter %2$s und lässt sich wiederherstellen."
+
+msgid "The install of %s did not complete; use Revert to restore it."
+msgstr "Die Installation von %s wurde nicht abgeschlossen. Wählen Sie „Wiederherstellen“."
+
+msgid "The key ring could not be fetched: %s."
+msgstr "Der Schlüsselbund konnte nicht abgerufen werden: %s."
+
+msgid "The key ring could not be fetched: no response."
+msgstr "Der Schlüsselbund konnte nicht abgerufen werden. Es gab keine Antwort."
+
+msgid "The key ring does not match the expected format."
+msgstr "Der Schlüsselbund hat nicht das erwartete Format."
+
+msgid "The key ring has not been fetched yet. It will be, on the next daily check, or now."
+msgstr "Der Schlüsselbund wurde noch nicht abgerufen. Er wird bei der nächsten täglichen Prüfung oder auf Wunsch sofort abgerufen."
+
+msgid "The key ring has not been refreshed in over 30 days. Afterware Connect still works, but a refresh is worth doing."
+msgstr "Der Schlüsselbund wurde seit mehr als 30 Tagen nicht aktualisiert. Connect funktioniert weiterhin. Eine Aktualisierung ist empfehlenswert."
+
+msgid "The key ring is not JSON."
+msgstr "Der Schlüsselbund ist kein JSON."
+
+msgid "The key ring is unchanged."
+msgstr "Der Schlüsselbund ist unverändert."
+
+msgid "The key ring leaves no active signing key, so it was refused."
+msgstr "Der Schlüsselbund wurde abgelehnt, weil kein aktiver Signaturschlüssel übrig bliebe."
+
+msgid "The key ring lists no keys."
+msgstr "Der Schlüsselbund enthält keine Schlüssel."
+
+msgid "The key ring server answered with HTTP %d."
+msgstr "Der Schlüsselserver hat mit HTTP %d geantwortet."
+
+msgid "The key ring uses a schema version this build of Afterware Connect does not understand."
+msgstr "Diese Connect-Version unterstützt die Schemaversion des Schlüsselbunds nicht."
+
+msgid "The key ring withdraws the key that signed it, so nothing could read it back."
+msgstr "Der Schlüsselbund widerruft seinen eigenen Signaturschlüssel und wäre danach nicht erneut prüfbar."
+
+msgid "The manifest points at an update package Afterware does not serve. Package URLs must be served from Afterware hosts over HTTPS."
+msgstr "Das Manifest verweist auf ein Paket, das Afterware nicht ausliefert. Paket-URLs müssen HTTPS und einen Afterware-Host verwenden."
+
+msgid "The manifest received for this plugin is about a different plugin."
+msgstr "Das empfangene Manifest gehört zu einem anderen Plugin."
+
+msgid "The plugin folder name."
+msgstr "Name des Plugin-Verzeichnisses."
+
+msgid "The recorded backup %s is not inside the Afterware backups directory."
+msgstr "Die verzeichnete Sicherung %s liegt außerhalb des Afterware-Sicherungsverzeichnisses."
+
+msgid "The revert did not go through, so the plugin is still on the Afterware build."
+msgstr "Die Wiederherstellung ist fehlgeschlagen. Das Plugin verwendet weiterhin die Afterware-Version."
+
+msgid "The signing keys this site trusts for Afterware manifests and packages. Afterware rotates these from time to time; this site checks for changes once a day."
+msgstr "Diesen Schlüsseln vertraut die Website bei Afterware-Manifesten und -Paketen. Afterware wechselt Schlüssel von Zeit zu Zeit. Die Website prüft täglich auf Änderungen."
+
+msgid "The switch did not go through, so nothing was changed."
+msgstr "Der Wechsel ist fehlgeschlagen. Es wurde nichts geändert."
+
+msgid "The theme folder name."
+msgstr "Name des Theme-Verzeichnisses."
+
+msgid "The ticket could not be sent (%s). Your text is still in the form below."
+msgstr "Das Ticket konnte nicht gesendet werden (%s). Ihr Text steht weiterhin im Formular."
+
+msgid "The version in the plugin header."
+msgstr "Versionsangabe im Plugin-Header."
+
+msgid "The version in the theme header."
+msgstr "Versionsangabe im Theme-Header."
+
+msgid "There is no debug.log on this site, so there are no log lines to attach."
+msgstr "Auf dieser Website gibt es keine debug.log und somit keine Protokollzeilen zum Anhängen."
+
+msgid "There is no verified Afterware manifest for this plugin right now, so nothing can be installed."
+msgstr "Für dieses Plugin liegt derzeit kein verifiziertes Afterware-Manifest vor. Eine Installation ist nicht möglich."
+
+msgid "There is no verified Afterware manifest for this plugin right now, so this update package cannot be authorised."
+msgstr "Für dieses Plugin liegt derzeit kein verifiziertes Afterware-Manifest vor. Das Update-Paket kann nicht freigegeben werden."
+
+msgid "This build of Afterware Connect cannot verify updates yet. Update Afterware Connect when a new version is available."
+msgstr "Diese Connect-Version kann Updates noch nicht verifizieren. Aktualisieren Sie Afterware Connect, sobald eine neue Version verfügbar ist."
+
+msgid "This build of Afterware Connect has no signing keys pinned, so updates cannot be verified. Update Afterware Connect."
+msgstr "Diese Connect-Version enthält keine verankerten Signaturschlüssel und kann keine Updates verifizieren. Aktualisieren Sie Afterware Connect."
+
+msgid "This build requires %1$s %2$s or newer; this site runs %3$s. Review the requirements before changing your site."
+msgstr "Diese Version erfordert %1$s %2$s oder neuer. Ihre Website verwendet %3$s. Prüfen Sie die Voraussetzungen vor dem Wechsel."
+
+msgid "This build trusts no signing keys yet. Updates from Afterware are refused until a release ships with keys, so there is nothing to fetch and nothing to check."
+msgstr "Diese Version vertraut noch keinen Signaturschlüsseln. Bis eine Version mit verankerten Schlüsseln erscheint, werden Afterware-Updates abgelehnt. Derzeit gibt es nichts abzurufen oder zu prüfen."
+
+msgid "This site has not fetched and checked the signature on this build yet. Switching fetches it first and stops if it does not verify."
+msgstr "Diese Website hat die Version noch nicht abgerufen und ihre Signatur geprüft. Beim Wechsel holt Connect dies nach und bricht bei ungültiger Signatur ab."
+
+msgid "This site is connected to Afterware."
+msgstr "Diese Website ist mit Afterware verbunden."
+
+msgid "This site is no longer connected to Afterware. Plugins already on an Afterware build stay exactly as they are, and you can still revert them."
+msgstr "Die Verbindung zu Afterware wurde getrennt. Bereits umgestellte Plugins bleiben unverändert und können weiterhin zurückgesetzt werden."
+
+msgid "This site is not connected to Afterware yet, so there is nowhere to send a ticket. Connect it from the overview first."
+msgstr "Verbinden Sie die Website zuerst in der Übersicht mit Afterware, damit Sie ein Ticket senden können."
+
+msgid "This site is not connected to Afterware. Until it is, nothing is scanned, no risk report comes back, and no Afterware updates are offered."
+msgstr "Diese Website ist nicht mit Afterware verbunden. Ohne Verbindung werden keine Prüfungen ausgeführt, Risikoberichte erstellt oder Afterware-Updates angeboten."
+
+msgid "Ticket"
+msgstr "Ticket"
+
+msgid "Ticket %s opened."
+msgstr "Ticket %s eröffnet."
+
+msgid "Ticket held back"
+msgstr "Ticket zurückgehalten"
+
+msgid "Ticket opened."
+msgstr "Ticket eröffnet."
+
+msgid "Ticket opened. Reference: %s."
+msgstr "Ticket eröffnet. Referenz: %s."
+
+msgid "Ticket opened: %s"
+msgstr "Ticket eröffnet: %s"
+
+msgid "Tickets"
+msgstr "Supporttickets"
+
+msgid "Tickets go to the people who maintain these builds. Every ticket carries what versions this site is running, so you do not have to describe your setup."
+msgstr "Tickets gehen an die für diese Versionen zuständigen Personen. Die installierten Softwareversionen werden mitgeschickt. Sie müssen Ihre Umgebung nicht noch einmal beschreiben."
+
+msgid "Too many connection codes were requested. Wait an hour before trying again."
+msgstr "Es wurden zu viele Verbindungscodes angefordert. Versuchen Sie es in einer Stunde erneut."
+
+msgid "Trusted since"
+msgstr "Vertrauenswürdig seit"
+
+msgid "Trusted until"
+msgstr "Vertrauenswürdig bis"
+
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+msgid "Type %s to confirm."
+msgstr "Geben Sie zur Bestätigung %s ein."
+
+msgid "Type the plugin slug to confirm"
+msgstr "Zur Bestätigung die Plugin-Kennung eingeben"
+
+msgid "Type the word to confirm"
+msgstr "Bestätigungswort eingeben"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "Unfinished switch"
+msgstr "Unvollständiger Wechsel"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Unknown to Afterware"
+msgstr "Afterware nicht bekannt"
+
+msgid "Up to date. This is the newest build Afterware has signed."
+msgstr "Aktuell. Dies ist die neueste von Afterware signierte Version."
+
+msgid "Update URI"
+msgstr "Update-URI"
+
+msgid "Update available: %s."
+msgstr "Update verfügbar: %s."
+
+msgid "Updated"
+msgstr "Aktualisiert"
+
+msgid "Updates"
+msgstr "Updates"
+
+msgid "Updates cannot be checked on this build of Afterware Connect."
+msgstr "Mit dieser Connect-Version können keine Updates geprüft werden."
+
+msgid "Updates cannot be verified"
+msgstr "Updates können nicht verifiziert werden"
+
+msgid "Updates paused"
+msgstr "Updates pausiert"
+
+msgid "Upstream copy"
+msgstr "Ursprüngliche Version"
+
+msgid "Usage: wp afterware connect --key=<site key>"
+msgstr "Aufruf: wp afterware connect --key=<site key>"
+
+msgid "Usage: wp afterware revert <slug> [--yes]"
+msgstr "Aufruf: wp afterware revert <slug> [--yes]"
+
+msgid "Usage: wp afterware switch <slug> [--yes]"
+msgstr "Aufruf: wp afterware switch <slug> [--yes]"
+
+msgid "Usage: wp afterware ticket <slug> --subject=<subject> [--body=<body>] [--kind=question|breakage] [--log]"
+msgstr "Aufruf: wp afterware ticket <slug> --subject=<subject> [--body=<body>] [--kind=question|breakage] [--log]"
+
+msgid "Verification failed"
+msgstr "Prüfung fehlgeschlagen"
+
+msgid "Verification failed for %s"
+msgstr "Prüfung für %s fehlgeschlagen"
+
+msgid "Verification failure"
+msgstr "Prüffehler"
+
+msgid "Verification unavailable"
+msgstr "Prüfung nicht verfügbar"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Version %s installed"
+msgstr "Version %s installiert"
+
+msgid "View"
+msgstr "Ansehen"
+
+msgid "What changes when you switch"
+msgstr "Was sich beim Wechsel ändert"
+
+msgid "What happened?"
+msgstr "Was ist passiert?"
+
+msgid "What kind of ticket?"
+msgstr "Welche Art von Ticket?"
+
+msgid "What this site sends"
+msgstr "Welche Daten diese Website sendet"
+
+msgid "What you did, what you expected, and what happened instead."
+msgstr "Was haben Sie getan, was haben Sie erwartet und was ist stattdessen passiert?"
+
+msgid "Whether the plugin is switched on."
+msgstr "Ob das Plugin aktiviert ist."
+
+msgid "Whether the theme is the one in use."
+msgstr "Ob das Theme aktiv ist."
+
+msgid "Which plugin?"
+msgstr "Welches Plugin?"
+
+msgid "WordPress cannot write to the plugins directory without FTP credentials; switch from the Plugins screen is not available on this host yet."
+msgstr "WordPress benötigt FTP-Zugangsdaten zum Schreiben ins Plugin-Verzeichnis. Ein Wechsel über die Plugin-Ansicht ist auf diesem Host derzeit nicht möglich."
+
+msgid "WordPress cannot write to wp-content without FTP credentials, so Afterware cannot store a backup on this host."
+msgstr "WordPress benötigt FTP-Zugangsdaten zum Schreiben in wp-content. Afterware kann auf diesem Host keine Sicherung speichern."
+
+msgid "WordPress could not install the plugin files."
+msgstr "WordPress konnte die Plugin-Dateien nicht installieren."
+
+msgid "WordPress tried to install an update package that Afterware never offered for this plugin."
+msgstr "WordPress hat versucht, ein Update-Paket zu installieren, das Afterware für dieses Plugin nicht angeboten hat."
+
+msgid "WordPress version"
+msgstr "WordPress-Version"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "You can move these to an Afterware build now."
+msgstr "Diese Plugins können Sie jetzt auf die Afterware-Version umstellen."
+
+msgid "You do not have permission to connect this site to an account."
+msgstr "Sie dürfen diese Website nicht mit einem Konto verbinden."
+
+msgid "You do not have permission to install or change plugins on this site."
+msgstr "Sie dürfen auf dieser Website keine Plugins installieren oder ändern."
+
+msgid "You do not have permission to manage Afterware on this site."
+msgstr "Sie dürfen Afterware auf dieser Website nicht verwalten."
+
+msgid "Your settings and data"
+msgstr "Ihre Einstellungen und Daten"
+
+msgid "always"
+msgstr "immer"
+
+msgid "at"
+msgstr "unter"
+
+msgid "in %s"
+msgstr "in %s"
+
+msgid "missing on disk"
+msgstr "fehlt auf dem Datenträger"
+
+msgid "no"
+msgstr "nein"
+
+msgid "no details"
+msgstr "keine Angaben"
+
+msgid "no end date"
+msgstr "kein Enddatum"
+
+msgid "reason unrecorded"
+msgstr "Grund nicht erfasst"
+
+msgid "the last scan did not say, and no verified list of builds is stored"
+msgstr "die letzte Prüfung enthält dazu keine Angabe und es liegt keine verifizierte Versionsliste vor"
+
+msgid "yes"
+msgstr "ja"
+
+msgctxt "prefix read out before a key status chip label"
+msgid "Status: "
+msgstr "Status: "
+
+msgctxt "prefix read out before a status chip label"
+msgid "Status: "
+msgstr "Status: "
+
+msgctxt "prefix read out before a ticket kind"
+msgid "Kind: "
+msgstr "Art: "
+
+msgctxt "prefix read out before an activity kind"
+msgid "Kind: "
+msgstr "Art: "

@@ -398,6 +398,9 @@ msgstr "Telepítés a WordPress frissítési oldaláról"
 msgid "Installed"
 msgstr "Telepítve"
 
+msgid "Inventory, risk report and signed in-place updates for abandoned WordPress plugins, maintained by Afterware."
+msgstr "Bővítményleltár, kockázati jelentés és aláírt frissítések az Afterware által karbantartott, magukra hagyott WordPress-bővítményekhez."
+
 msgid "Key"
 msgstr "Kulcs"
 
@@ -1102,4 +1105,3 @@ msgstr "Típus: "
 msgctxt "prefix read out before an activity kind"
 msgid "Kind: "
 msgstr "Típus: "
-

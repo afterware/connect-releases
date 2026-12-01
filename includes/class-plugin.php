@@ -59,6 +59,7 @@ final class Plugin {
 	 * @return void
 	 */
 	public static function boot() {
+		add_filter( 'load_textdomain_mofile', array( __CLASS__, 'regional_catalog' ), 10, 2 );
 		load_plugin_textdomain( 'afterware', false, dirname( plugin_basename( AFTERWARE_FILE ) ) . '/languages' );
 		add_action( 'afterware_daily_scan', array( Connection::class, 'scan_quietly' ) );
 		add_action( 'afterware_daily_scan', array( __CLASS__, 'refresh_key_ring' ) );
@@ -72,6 +73,24 @@ final class Plugin {
 		if ( defined( 'WP_CLI' ) && WP_CLI && class_exists( 'Afterware\\CLI\\Commands' ) ) {
 			\WP_CLI::add_command( 'afterware', CLI\Commands::class );
 		}
+	}
+
+	/**
+	 * Uses the bundled base translation when a regional language pack is unavailable.
+	 *
+	 * @param string $file Requested catalog path.
+	 * @param string $domain Text domain.
+	 * @return string
+	 */
+	public static function regional_catalog( $file, $domain ) {
+		if ( 'afterware' !== $domain || dirname( $file ) !== AFTERWARE_DIR . 'languages' || is_file( $file ) ) {
+			return $file;
+		}
+		if ( preg_match( '/^afterware-(es|de)(?:_[a-zA-Z]+)*\.mo$/D', basename( $file ), $matches ) ) {
+			$base = 'es' === $matches[1] ? 'es_ES' : 'de_DE';
+			return AFTERWARE_DIR . 'languages/afterware-' . $base . '.mo';
+		}
+		return $file;
 	}
 
 	/**

@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "development_commit": "4bd4a9c192e313509a0672c80325950481c8b5e9",
+  "version": "0.3.3",
+  "development_commit": "90dd9d289d03e9b126183c6509281d9e850a7450",
   "publication": "Complete GPL runtime source snapshot; development history is not included.",
-  "build": "git archive --format=zip --prefix=afterware/ v0.3.2 > afterware-connect-0.3.2.zip"
+  "build": "git archive --format=zip --prefix=afterware/ v0.3.3 > afterware-connect-0.3.3.zip"
 }
