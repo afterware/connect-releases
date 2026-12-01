@@ -146,6 +146,9 @@ msgstr "Az Afterware nem tudta engedélyezni a webhely frissítéseit. Ellenőri
 msgid "Afterware could not be reached: %s."
 msgstr "Az Afterware nem érhető el: %s."
 
+msgid "Afterware could not confirm the disconnection. Please try again."
+msgstr "Az Afterware nem tudta megerősíteni a kapcsolat bontását. Kérjük, próbálja újra."
+
 msgid "Afterware could not verify the update for %s. The update was not installed and your site was not changed. Check the Afterware activity log, or contact support if this keeps happening."
 msgstr "Az Afterware nem tudta ellenőrizni a(z) %s frissítését. A frissítést nem telepítettük, és a webhelyet nem módosítottuk. Ellenőrizze az Afterware tevékenységnaplóját, vagy ha a hiba ismétlődik, forduljon az ügyfélszolgálathoz."
 
@@ -260,6 +263,9 @@ msgstr "A kód lejár:"
 msgid "Come from updates.afterware.io and are signed. Anything that does not verify is refused, never installed."
 msgstr "Az updates.afterware.io címről érkeznek, és alá vannak írva. Amit nem sikerül ellenőrizni, azt a rendszer elutasítja és nem telepíti."
 
+msgid "Connect this site"
+msgstr "Webhely csatlakoztatása"
+
 msgid "Connect this site first (wp afterware connect --key=…)"
 msgstr "Először kapcsolja össze a webhelyet (wp afterware connect --key=…)"
 
@@ -331,6 +337,9 @@ msgstr "Nincs kapcsolat"
 
 msgid "Disconnected from Afterware."
 msgstr "Kapcsolat bontva az Afterware-rel."
+
+msgid "Disconnecting frees this site’s seat for another website. Your subscription and billing stay the same."
+msgstr "A kapcsolat bontásával a hely felszabadul egy másik webhely számára. Az előfizetés és a számlázás változatlan marad."
 
 msgid "Disconnecting stops scans and Afterware updates. Plugins already on an Afterware build stay exactly as they are, and you can still revert them from their own screens."
 msgstr "A kapcsolat bontása leállítja a vizsgálatokat és az Afterware-frissítéseket. Az Afterware-verziót használó bővítmények változatlanok maradnak, és a saját oldalukon továbbra is visszaállíthatók."
@@ -936,9 +945,6 @@ msgstr "Megbízható ettől"
 
 msgid "Trusted until"
 msgstr "Megbízható eddig"
-
-msgid "Try again"
-msgstr "Újrapróbálkozás"
 
 msgid "Type %s to confirm."
 msgstr "A megerősítéshez írja be: %s."

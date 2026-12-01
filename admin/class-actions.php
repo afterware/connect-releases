@@ -132,7 +132,12 @@ final class Actions {
 			self::back( Admin::PAGE . '-settings', 'confirm-mismatch' );
 		}
 
-		Connection::disconnect();
+		$result = Connection::disconnect_site();
+		if ( is_wp_error( $result ) ) {
+			Notices::add( 'disconnect', 'error', $result->get_error_message() );
+			self::back( Admin::PAGE . '-settings' );
+		}
+		Notices::remove( 'disconnect' );
 		self::back( Admin::PAGE . '-settings', 'disconnected' );
 	}
 

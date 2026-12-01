@@ -47,6 +47,7 @@ final class Admin_Data {
 		$counts = self::counts( $rows );
 
 		return array(
+			'disconnect_url'     => Admin::page_url( Admin::PAGE . '-settings' ) . '#afterware-disconnect',
 			'claim_settings_url' => Admin::page_url( Admin::PAGE . '-settings' ) . '#afterware-account',
 			'connected'          => Connection::is_connected(),
 			'has_report'         => null !== $report,

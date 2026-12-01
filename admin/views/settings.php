@@ -46,8 +46,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<dd><?php esc_html_e( 'Stored on this site and sent with each request. It is never shown again after registration.', 'afterware' ); ?></dd>
 			</dl>
 
-			<h3><?php esc_html_e( 'Disconnect', 'afterware' ); ?></h3>
+			<h3 id="afterware-disconnect"><?php esc_html_e( 'Disconnect', 'afterware' ); ?></h3>
 			<p><?php esc_html_e( 'Disconnecting stops scans and Afterware updates. Plugins already on an Afterware build stay exactly as they are, and you can still revert them from their own screens.', 'afterware' ); ?></p>
+			<p><?php esc_html_e( 'Disconnecting frees this site’s seat for another website. Your subscription and billing stay the same.', 'afterware' ); ?></p>
 			<p><?php esc_html_e( 'Deleting Afterware Connect is a different thing, and it does delete the backups: revert anything you want the original of before you uninstall it.', 'afterware' ); ?></p>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="afterware-form">
 				<?php wp_nonce_field( 'afterware_disconnect', '_wpnonce_afterware_disconnect' ); ?>

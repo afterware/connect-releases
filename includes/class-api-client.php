@@ -54,6 +54,15 @@ final class Api_Client {
 	}
 
 	/**
+	 * Releases this installation and its seat on the platform.
+	 *
+	 * @return array<string,mixed>|WP_Error
+	 */
+	public function disconnect() {
+		return $this->send( 'POST', $this->url( '/sites/disconnect' ), array() );
+	}
+
+	/**
 	 * POST /sites/claim-code, with an explicit JSON body for the API's origin guard.
 	 *
 	 * @return array<string,mixed>|WP_Error

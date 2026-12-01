@@ -66,7 +66,7 @@ final class Update_Access {
 	}
 
 	/** Removes only our pending updates, preserving other plugins and core metadata. */
-	private static function remove_pending_updates(): void {
+	public static function remove_pending_updates(): void {
 		$updates = get_site_transient( 'update_plugins' );
 		if ( ! is_object( $updates ) || ! isset( $updates->response ) || ! is_array( $updates->response ) ) {
 			return;

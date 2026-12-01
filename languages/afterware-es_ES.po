@@ -146,6 +146,9 @@ msgstr "Afterware no pudo autorizar las actualizaciones de este sitio. Comprueba
 msgid "Afterware could not be reached: %s."
 msgstr "No se pudo conectar con Afterware: %s."
 
+msgid "Afterware could not confirm the disconnection. Please try again."
+msgstr "Afterware no ha podido confirmar la desconexión. Vuelve a intentarlo."
+
 msgid "Afterware could not verify the update for %s. The update was not installed and your site was not changed. Check the Afterware activity log, or contact support if this keeps happening."
 msgstr "Afterware no ha podido verificar la actualización de %s. No se ha instalado ni se ha modificado el sitio. Consulta el registro de actividad o contacta con soporte si el problema persiste."
 
@@ -260,6 +263,9 @@ msgstr "El código caduca el"
 msgid "Come from updates.afterware.io and are signed. Anything that does not verify is refused, never installed."
 msgstr "Proceden de updates.afterware.io y están firmadas. Si una actualización no supera la verificación, se rechaza sin instalarla."
 
+msgid "Connect this site"
+msgstr "Conectar este sitio"
+
 msgid "Connect this site first (wp afterware connect --key=…)"
 msgstr "Conecta primero el sitio (wp afterware connect --key=…)"
 
@@ -331,6 +337,9 @@ msgstr "Desconectado"
 
 msgid "Disconnected from Afterware."
 msgstr "Se ha desconectado de Afterware."
+
+msgid "Disconnecting frees this site’s seat for another website. Your subscription and billing stay the same."
+msgstr "Al desconectar este sitio, su plaza queda libre para otra web. La suscripción y la facturación siguen como hasta ahora."
 
 msgid "Disconnecting stops scans and Afterware updates. Plugins already on an Afterware build stay exactly as they are, and you can still revert them from their own screens."
 msgstr "Al desconectar el sitio se detienen los análisis y las actualizaciones de Afterware. Los plugins instalados siguen como están y aún puedes restaurarlos desde sus respectivas pantallas."
@@ -936,9 +945,6 @@ msgstr "De confianza desde"
 
 msgid "Trusted until"
 msgstr "De confianza hasta"
-
-msgid "Try again"
-msgstr "Reintentar"
 
 msgid "Type %s to confirm."
 msgstr "Escribe %s para confirmar."

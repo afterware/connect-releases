@@ -16,6 +16,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 		<?php wp_nonce_field( 'afterware_retry_register', '_wpnonce_afterware_retry_register' ); ?>
 		<input type="hidden" name="action" value="afterware_retry_register" />
-		<button type="submit" class="button button-primary"><?php esc_html_e( 'Try again', 'afterware' ); ?></button>
+		<button type="submit" class="button button-primary"><?php esc_html_e( 'Connect this site', 'afterware' ); ?></button>
 	</form>
 </div>

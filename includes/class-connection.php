@@ -193,6 +193,26 @@ final class Connection {
 	}
 
 	/**
+	 * Revokes the registration before removing the credentials needed for a retry.
+	 *
+	 * @return true|WP_Error
+	 */
+	public static function disconnect_site() {
+		if ( self::is_connected() ) {
+			$client = new Api_Client( AFTERWARE_API_BASE, Options::get( Options::SITE_KEY ) );
+			$result = $client->disconnect();
+			if ( is_wp_error( $result ) ) {
+				return $result;
+			}
+			if ( true !== ( $result['disconnected'] ?? false ) ) {
+				return new WP_Error( 'afterware_disconnect', __( 'Afterware could not confirm the disconnection. Please try again.', 'afterware' ) );
+			}
+		}
+		self::disconnect();
+		return true;
+	}
+
+	/**
 	 * Removes the stored site key, id and registration time.
 	 *
 	 * @return void
@@ -203,6 +223,13 @@ final class Connection {
 		Options::delete( Options::SITE_ID );
 		Options::delete( Options::REGISTERED_AT );
 		Options::delete( Options::CLAIM_CODE );
+		Options::delete( Options::REPORT );
+		Options::delete( Options::MANIFESTS );
+		Update_Access::remove_pending_updates();
+		Update_Access::recovered();
+		wp_clear_scheduled_hook( self::REFRESH_HOOK );
+		wp_clear_scheduled_hook( 'afterware_daily_scan' );
+		delete_transient( 'afterware_activated' );
 
 		Activity::log( 'disconnected', null );
 	}
@@ -220,6 +247,9 @@ final class Connection {
 	 * @return void
 	 */
 	private static function schedule_manifest_refresh() {
+		if ( ! wp_next_scheduled( 'afterware_daily_scan' ) ) {
+			wp_schedule_event( time() + HOUR_IN_SECONDS, 'daily', 'afterware_daily_scan' );
+		}
 		if ( false === wp_next_scheduled( self::REFRESH_HOOK ) ) {
 			wp_schedule_single_event( time() + self::REFRESH_DELAY, self::REFRESH_HOOK );
 		}

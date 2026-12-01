@@ -146,6 +146,9 @@ msgstr "Afterware konnte Updates für diese Website nicht freigeben. Prüfen Sie
 msgid "Afterware could not be reached: %s."
 msgstr "Afterware war nicht erreichbar: %s."
 
+msgid "Afterware could not confirm the disconnection. Please try again."
+msgstr "Afterware konnte die Trennung nicht bestätigen. Bitte versuchen Sie es erneut."
+
 msgid "Afterware could not verify the update for %s. The update was not installed and your site was not changed. Check the Afterware activity log, or contact support if this keeps happening."
 msgstr "Afterware konnte das Update für %s nicht verifizieren. Es wurde nichts installiert und Ihre Website blieb unverändert. Prüfen Sie das Aktivitätsprotokoll oder kontaktieren Sie bei wiederholtem Auftreten den Support."
 
@@ -260,6 +263,9 @@ msgstr "Code gültig bis:"
 msgid "Come from updates.afterware.io and are signed. Anything that does not verify is refused, never installed."
 msgstr "Sie stammen von updates.afterware.io und sind signiert. Schlägt die Prüfung fehl, wird das Update nicht installiert."
 
+msgid "Connect this site"
+msgstr "Diese Website verbinden"
+
 msgid "Connect this site first (wp afterware connect --key=…)"
 msgstr "Verbinden Sie zuerst die Website (wp afterware connect --key=…)"
 
@@ -331,6 +337,9 @@ msgstr "Getrennt"
 
 msgid "Disconnected from Afterware."
 msgstr "Verbindung zu Afterware getrennt."
+
+msgid "Disconnecting frees this site’s seat for another website. Your subscription and billing stay the same."
+msgstr "Wenn Sie diese Website trennen, wird ihr Platz für eine andere Website frei. Ihr Abo und Ihre Abrechnung laufen wie bisher weiter."
 
 msgid "Disconnecting stops scans and Afterware updates. Plugins already on an Afterware build stay exactly as they are, and you can still revert them from their own screens."
 msgstr "Durch das Trennen enden Prüfungen und Afterware-Updates. Bereits umgestellte Plugins bleiben unverändert und lassen sich weiterhin in ihrer jeweiligen Ansicht zurücksetzen."
@@ -936,9 +945,6 @@ msgstr "Vertrauenswürdig seit"
 
 msgid "Trusted until"
 msgstr "Vertrauenswürdig bis"
-
-msgid "Try again"
-msgstr "Erneut versuchen"
 
 msgid "Type %s to confirm."
 msgstr "Geben Sie zur Bestätigung %s ein."

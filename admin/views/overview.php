@@ -32,6 +32,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<input type="hidden" name="action" value="afterware_scan" />
 				<button type="submit" class="button button-primary"><?php esc_html_e( 'Scan now', 'afterware' ); ?></button>
 			</form>
+			<a class="button" href="<?php echo esc_url( $data['disconnect_url'] ); ?>"><?php esc_html_e( 'Disconnect this site', 'afterware' ); ?></a>
 		<?php endif; ?>
 	</div>
 
